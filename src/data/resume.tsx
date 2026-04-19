@@ -178,6 +178,33 @@ export const DATA = {
     ],
     image: "/aws-project1.png",
     video: "",
+  } ,
+  {
+    title: "SQL Data Warehouse using Medallion Architecture",
+    href: "#",
+    dates: "Mar 2026",
+    active: true,
+    description:
+      "Built an end-to-end data warehouse in MySQL using Medallion Architecture (Bronze, Silver, Gold), transforming raw CSV data into analytics-ready datasets through data cleaning, validation, deduplication, and type conversion, and designing a Star Schema for efficient reporting.",
+    technologies: [
+      "MySQL",
+      "SQL",
+      "ETL Pipeline",
+      "Medallion Architecture",
+      "Data Warehousing",
+      "Star Schema",
+      "Data Modeling",
+      "Window Functions"
+    ],
+    links: [
+      {
+        type: "Source",
+        href: "https://github.com/297Lokesh/sql_Data_Warehouse_project",
+        icon: <Icons.github className="size-3" />,
+      },
+    ],
+    image: "/sql-dwh-project.png",
+    video: "",
   }
 ],
 
